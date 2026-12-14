@@ -1,0 +1,34 @@
+# Código-fonte mantido em branches/repositórios separados
+/kernel/samsung-smdk4412/
+/buildroot/
+
+# Arquivos de compilação
+/output/
+/build/
+/dist/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Segredos e credenciais
+secrets.h
+.env
+.env.*
